@@ -16,7 +16,7 @@
 # file.write("\n小白") # 預設的編碼模式不支援中文
 # file.close() # 需要關閉,否則浪費電腦資源
 
-# 自動關閉
+# 自動關閉（確実にファイルを閉じる）
 # with open("./day9/123.txt", "a", encoding="utf-8") as file:
 #     file.write("\n小白")
 
